@@ -36,7 +36,7 @@ A virtualized multi-site network security lab built in **VMware** using two **OP
 * **End-to-End Verification:** Confirmed bidirectional connectivity across all hops using `ping`, `traceroute`, and OPNsense **Firewall > Log Files > Live View**.
 
 ## 📸 Screenshots & Evidence
-* `[Topology Diagram]` -> ![Annaba-Constantine OPNsense Topology](annaba-constantine-topology.drawio.png)
+![Annaba-Constantine OPNsense Topology](annaba-constantine-topology.drawio.png)
 
 
 ## 🧠 Lessons Learned & Troubleshooting

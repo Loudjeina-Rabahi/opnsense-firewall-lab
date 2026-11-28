@@ -36,9 +36,8 @@ A virtualized multi-site network security lab built in **VMware** using two **OP
 * **End-to-End Verification:** Confirmed bidirectional connectivity across all hops using `ping`, `traceroute`, and OPNsense **Firewall > Log Files > Live View**.
 
 ## 📸 Screenshots & Evidence
-* `[Topology Diagram]` -> Add your draw.io diagram in `diagrams/annaba-constantine-topology.png`
-* `[Routing & Gateways]` -> Add screenshots of static routes on `ops1` and `ops2` in `screenshots/`
-* `[Firewall Rules & Live Logs]` -> Add sanitized screenshots of firewall policies and successful cross-site `ping`/`traceroute` tests
+* `[Topology Diagram]` -> ![Annaba-Constantine OPNsense Topology](annaba-constantine-topology.drawio.png)
+
 
 ## 🧠 Lessons Learned & Troubleshooting
 * *Learned that OPNsense blocks RFC 1918 private IP ranges by default on WAN/transit interfaces, which must be unchecked when routing private subnets across a site-to-site lab link.*

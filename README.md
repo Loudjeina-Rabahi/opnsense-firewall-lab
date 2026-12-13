@@ -39,10 +39,10 @@ A virtualized multi-site network security lab built in **VMware** using two **OP
 ![Annaba-Constantine OPNsense Topology](annaba-constantine-topology.drawio.png)
 ### OPNsense Firewall Dashboards
 #### 1. ops1 (Annaba) — `192.168.23.8`
-![ops1 Annaba OPNsense Dashboard](ops1-annaba-dashboard.png)
+![ops1 Annaba OPNsense Dashboard](OPS_Annaba.png)
 
 #### 2. ops2 (Constantine) — `192.168.25.2`
-![ops2 Constantine OPNsense Dashboard](ops2-constantine-dashboard.png)
+![ops2 Constantine OPNsense Dashboard](OPS_Constantine.png)
 
 ## 🧠 Lessons Learned & Troubleshooting
 * *Learned that OPNsense blocks RFC 1918 private IP ranges by default on WAN/transit interfaces, which must be unchecked when routing private subnets across a site-to-site lab link.*

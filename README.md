@@ -21,10 +21,10 @@ A virtualized multi-site network security lab built in **VMware** using two **OP
 
 | VM / Host | Role | Interface / VMware Adapter | IP Address / Subnet | Gateway |
 | :--- | :--- | :--- | :--- | :--- |
-| **PC-Annaba** | Annaba LAN Host | VMnet3 | `192.168.23.10/24` | `192.168.23.8` |
+| **PC-Annaba** | Annaba LAN Host | VMnet3 | `192.168.23.23/24` | `192.168.23.8` |
 | **ops1 (Annaba)** | Branch Firewall 1 | LAN: VMnet3<br>Transit/WAN: VMnet2 | `192.168.23.8/24`<br>`192.168.16.123/24` | `192.168.16.125` *(via Gateway)* |
 | **ops2 (Constantine)** | Branch Firewall 2 | Transit/WAN: VMnet2<br>LAN: VMnet0 | `192.168.16.125/24`<br>`192.168.25.2/24` | `192.168.16.123` *(via Gateway)* |
-| **PC-Constantine** | Constantine LAN Host | VMnet0 | `192.168.25.11/24` | `192.168.25.2` |
+| **PC-Constantine** | Constantine LAN Host | VMnet0 | `192.168.25.25/24` | `192.168.25.2` |
 
 ## ⚙️ Key Configurations Implemented
 * **Interface Assignment:** Configured dedicated LAN and transit interfaces on both `ops1` (Annaba) and `ops2` (Constantine) matching their assigned VMware `VMnet` switches.

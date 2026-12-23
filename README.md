@@ -13,7 +13,7 @@ A virtualized multi-site network security lab built in **VMware** using two **OP
 ### Visual Architecture
 ```text
 [PC-Annaba]              [ops1: Annaba]               [ops2: Constantine]            [PC-Constantine]
-192.168.23.10 <---> .8 (VMnet3) | (VMnet2) .123 <---> .125 (VMnet2) | (VMnet0) .2 <---> 192.168.25.11
+192.168.23.23 <---> .8 (VMnet3) | (VMnet2) .123 <---> .125 (VMnet2) | (VMnet0) .2 <---> 192.168.25.25
      \___ 192.168.23.0/24 ___/       \_____ 192.168.16.0/24 _____/       \___ 192.168.25.0/24 ___/
 ```
 
@@ -32,7 +32,7 @@ A virtualized multi-site network security lab built in **VMware** using two **OP
   * On **ops1 (Annaba)**, added a gateway pointing to `192.168.16.125` (`ops2`) and a static route to reach `192.168.25.0/24`.
   * On **ops2 (Constantine)**, added a gateway pointing to `192.168.16.123` (`ops1`) and a static route to reach `192.168.23.0/24`.
   * Disabled *"Block private networks"* on transit interfaces (`VMnet2`) so RFC 1918 traffic can pass between sites.
-* **Firewall Policies:** Configured explicit pass rules on LAN and transit interfaces to allow authorized ICMP/application traffic between `192.168.23.10` and `192.168.25.11`.
+* **Firewall Policies:** Configured explicit pass rules on LAN and transit interfaces to allow authorized ICMP/application traffic between `192.168.23.23` and `192.168.25.25`.
 * **End-to-End Verification:** Confirmed bidirectional connectivity across all hops using `ping`, `traceroute`, and OPNsense **Firewall > Log Files > Live View**.
 
 ## 📸 Screenshots & Evidence

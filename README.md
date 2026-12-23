@@ -1,4 +1,7 @@
 # OPNsense Multi-Site Firewall & Routing Lab (Annaba – Constantine)
+![Firewall](https://img.shields.io/badge/Firewall-OPNsense-D94F00?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Platform-VMware%20Workstation-607078?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Multi--Site%20Routing%20%26%20ACL-0078D6?style=for-the-badge)
 
 A virtualized multi-site network security lab built in **VMware** using two **OPNsense** firewalls (**Annaba** and **Constantine**) to implement inter-site routing, network segmentation, and stateful firewall policies across three subnets.
 
